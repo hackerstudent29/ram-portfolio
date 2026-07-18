@@ -37,6 +37,8 @@
   --font-graffiti: "Rubik Spray Paint", "Permanent Marker", "Bungee Shade", cursive;
   --font-graffiti-wet: "Rubik Wet Paint", "Permanent Marker", cursive;
   --font-graffiti-shade: "Bungee Shade", "Rubik Spray Paint", cursive;
+  --font-syne: "Syne", sans-serif;
+  --font-outfit: "Outfit", sans-serif;
   --ease-luxury: cubic-bezier(0.16, 1, 0.3, 1);
 }
 
@@ -128,6 +130,15 @@
 
   .font-mono {
     font-family: var(--font-mono);
+  }
+
+  .font-syne {
+    font-family: var(--font-syne);
+    font-weight: 700;
+  }
+
+  .font-outfit {
+    font-family: var(--font-outfit);
   }
 
   .text-balance {

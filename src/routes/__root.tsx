@@ -122,7 +122,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       },
       {
         rel: "stylesheet",
-        href: "https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,300..900&family=Geist:wght@300..700&family=Geist+Mono:wght@400;500&family=Rubik+Spray+Paint&family=Rubik+Wet+Paint&family=Bungee+Shade&family=Permanent+Marker&display=swap",
+        href: "https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,300..900&family=Geist:wght@300..700&family=Geist+Mono:wght@400;500&family=Rubik+Spray+Paint&family=Rubik+Wet+Paint&family=Bungee+Shade&family=Permanent+Marker&family=Syne:wght@400..800&family=Outfit:wght@100..900&display=swap",
       },
     ],
   }),
