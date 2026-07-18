@@ -281,9 +281,29 @@ function About() {
         />
         <div className="relative mx-auto max-w-7xl px-6 py-24 md:px-10 md:py-20">
           <div className="grid grid-cols-12 gap-6">
-            <p className="col-span-12 md:col-span-3 text-xs uppercase tracking-[0.3em] text-muted-foreground">
-              (01) — origin story
-            </p>
+            <motion.p 
+              initial="hidden"
+              whileInView="visible"
+              viewport={{ once: true, margin: "-10%" }}
+              variants={{
+                hidden: {},
+                visible: { transition: { staggerChildren: 0.12 } },
+              }}
+              className="col-span-12 flex flex-wrap gap-[0.4em] md:col-span-3 text-xs uppercase tracking-[0.3em] text-muted-foreground h-fit"
+            >
+              {["(01)", "—", "origin", "story"].map((word, i) => (
+                <motion.span
+                  key={i}
+                  variants={{
+                    hidden: { opacity: 0, y: 10 },
+                    visible: { opacity: 1, y: 0, transition: { duration: 0.8, ease: [0.16, 1, 0.3, 1] } },
+                  }}
+                  className="inline-block"
+                >
+                  {word}
+                </motion.span>
+              ))}
+            </motion.p>
             <div className="col-span-12 space-y-6 md:col-span-9">
               <Reveal>
                 <p className="font-display text-2xl italic leading-snug md:text-4xl">

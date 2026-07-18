@@ -187,7 +187,6 @@ function Index() {
                 src="/ram-profile.jpeg"
                 alt="Portrait of Ramanathan S."
                 className="shadow-2xl"
-                waitForScroll
               >
                 <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-background/80 via-transparent to-transparent" />
                 <div className="absolute inset-x-0 bottom-0 p-5">

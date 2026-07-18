@@ -108,12 +108,12 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { name: "description", content: "This application is an interactive personal portfolio website for a Software Engineer & Creative Developer." },
       { property: "og:description", content: "This application is an interactive personal portfolio website for a Software Engineer & Creative Developer." },
       { name: "twitter:description", content: "This application is an interactive personal portfolio website for a Software Engineer & Creative Developer." },
-      { property: "og:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/a76403c1-7540-4728-aa95-92f427005e42/id-preview-77d79e35--8dbd7f21-5416-40f2-808e-ef7a39e7e6c1.lovable.app-1782972382160.png" },
-      { name: "twitter:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/a76403c1-7540-4728-aa95-92f427005e42/id-preview-77d79e35--8dbd7f21-5416-40f2-808e-ef7a39e7e6c1.lovable.app-1782972382160.png" },
+      { property: "og:image", content: "/ram-profile.jpeg" },
+      { name: "twitter:image", content: "/ram-profile.jpeg" },
     ],
     links: [
       { rel: "stylesheet", href: appCss },
-      { rel: "icon", href: "/favicon.ico", type: "image/x-icon" },
+      { rel: "icon", href: "/ram-profile.jpeg", type: "image/jpeg" },
       { rel: "preconnect", href: "https://fonts.googleapis.com" },
       {
         rel: "preconnect",
