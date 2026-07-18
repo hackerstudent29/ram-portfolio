@@ -140,15 +140,18 @@ export function SplashIntro() {
             transition={{ duration: 0.8, ease: EASE }}
             className="relative z-10 flex flex-col items-center"
           >
-            <div className="overflow-hidden">
-              <motion.h1
-                initial={{ y: "100%" }}
-                animate={{ y: 0 }}
-                transition={{ duration: 0.8, ease: EASE }}
-                className="font-syne text-[clamp(2.5rem,7vw,5rem)] leading-none text-foreground text-center"
-              >
-                RAMANATHAN S.
-              </motion.h1>
+            <div className="overflow-hidden flex">
+              {"RAMANATHAN S.".split("").map((char, i) => (
+                <motion.h1
+                  key={i}
+                  initial={{ y: "100%" }}
+                  animate={{ y: 0 }}
+                  transition={{ duration: 0.8, ease: EASE, delay: i * 0.04 }}
+                  className="font-display text-[clamp(2.5rem,7vw,5rem)] leading-none text-foreground text-center"
+                >
+                  {char === " " ? "\u00A0" : char}
+                </motion.h1>
+              ))}
             </div>
             
             <div className="overflow-hidden mt-3">
