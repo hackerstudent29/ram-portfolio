@@ -187,9 +187,9 @@ function ProjectSection({ p, index }: { p: Project; index: number }) {
 
       <div className="relative z-10">
         <article className="mx-auto w-full max-w-6xl px-5 md:px-10">
-          <div className="grid grid-cols-12 items-start gap-12 md:gap-16">
+          <div className="grid grid-cols-1 items-start gap-12 md:grid-cols-12 md:gap-16">
             {/* Plate + meta */}
-            <div className={`col-span-12 md:col-span-5 ${isEven ? "" : "md:order-last"}`}>
+            <div className={`md:col-span-5 ${isEven ? "" : "md:order-last"}`}>
               <RevealChunk progress={scrollYProgress} start={0.18} end={0.28} reduced={reduced} from={tiltDir}>
                 <div className="mb-4 flex items-center justify-between">
                   <p className="font-mono text-[10px] uppercase tracking-[0.35em] text-accent">
@@ -250,7 +250,7 @@ function ProjectSection({ p, index }: { p: Project; index: number }) {
             </div>
 
             {/* Copy */}
-            <div className="col-span-12 min-w-0 md:col-span-7">
+            <div className="min-w-0 md:col-span-7">
               <RevealChunk progress={scrollYProgress} start={0.20} end={0.30} reduced={reduced} from={tiltDir === "left" ? "right" : "left"}>
                 <h2 className="font-display leading-[0.95] tracking-tight text-[clamp(2rem,8vw,4rem)] md:text-4xl break-words">
                   {p.title}
